@@ -1,2 +1,2 @@
 Welcome to the GraduationProject wiki!
-![](https://postimg.org/image/4uwmzivc7/)
+![](http://www.photo-host.org/images/2016/07/18/lKWF5im.png)
